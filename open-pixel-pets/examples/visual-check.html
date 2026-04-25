@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Open Pixel Pets Visual Check</title>
+    <style>
+      :root {
+        --bg: #faf7fb;
+        --card: #ffffff;
+        --text: #1b1821;
+        --muted: #7d7692;
+        --line: #ece6f4;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: ui-rounded, "SF Pro Rounded", "Inter", system-ui, sans-serif;
+        background: radial-gradient(circle at top left, #ffe4ee, transparent 30%), radial-gradient(circle at top right, #e7eeff, transparent 30%), var(--bg);
+        color: var(--text);
+      }
+      .wrap {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 40px 24px 80px;
+      }
+      h1 {
+        margin: 0 0 8px;
+        font-size: 36px;
+      }
+      p {
+        margin: 0 0 24px;
+        color: var(--muted);
+        line-height: 1.6;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+        gap: 16px;
+      }
+      .card {
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 24px;
+        padding: 16px;
+        box-shadow: 0 10px 24px rgba(49, 38, 77, 0.06);
+      }
+      .card img {
+        width: 100%;
+        display: block;
+        image-rendering: pixelated;
+        image-rendering: crisp-edges;
+        border-radius: 18px;
+        background: #fff;
+      }
+      .name {
+        margin-top: 10px;
+        font-size: 14px;
+        font-weight: 700;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <h1>Open Pixel Pets · Visual Check</h1>
+      <p>Quick validation board for the first multi-species pixel pet direction.</p>
+      <div class="grid">
+        
+          <div class="card">
+            <img src="./preview/cat-orange-tabby-idle.png" alt="cat-orange-tabby-idle.png" />
+            <div class="name">cat-orange-tabby-idle.png</div>
+          </div>
+        
+          <div class="card">
+            <img src="./preview/dog-shiba-happy.png" alt="dog-shiba-happy.png" />
+            <div class="name">dog-shiba-happy.png</div>
+          </div>
+        
+          <div class="card">
+            <img src="./preview/rabbit-lop-idle.png" alt="rabbit-lop-idle.png" />
+            <div class="name">rabbit-lop-idle.png</div>
+          </div>
+        
+          <div class="card">
+            <img src="./preview/bird-parrot-surprised.png" alt="bird-parrot-surprised.png" />
+            <div class="name">bird-parrot-surprised.png</div>
+          </div>
+        
+          <div class="card">
+            <img src="./preview/hamster-golden-happy.png" alt="hamster-golden-happy.png" />
+            <div class="name">hamster-golden-happy.png</div>
+          </div>
+        
+          <div class="card">
+            <img src="./preview/fish-clownfish-idle.png" alt="fish-clownfish-idle.png" />
+            <div class="name">fish-clownfish-idle.png</div>
+          </div>
+        
+          <div class="card">
+            <img src="./preview/turtle-slider-happy.png" alt="turtle-slider-happy.png" />
+            <div class="name">turtle-slider-happy.png</div>
+          </div>
+        
+      </div>
+    </div>
+  </body>
+</html>

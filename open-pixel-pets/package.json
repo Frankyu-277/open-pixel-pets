@@ -1,0 +1,14 @@
+{
+  "name": "open-pixel-pets",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Open-source multi-species pixel pet asset starter",
+  "scripts": {
+    "generate": "node ./scripts/generate-pixel-pets.mjs",
+    "preview": "node ./scripts/render-preview.mjs",
+    "build": "npm run generate && npm run preview"
+  },
+  "dependencies": {
+    "@resvg/resvg-js": "^2.6.2"
+  }
+}

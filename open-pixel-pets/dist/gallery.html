@@ -1,0 +1,586 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Open Pixel Pets Gallery</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --bg: #faf7fb;
+        --card: #ffffff;
+        --text: #1b1821;
+        --muted: #7d7692;
+        --line: #ece6f4;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: ui-rounded, "SF Pro Rounded", "Inter", system-ui, sans-serif;
+        background: radial-gradient(circle at top left, #ffe4ee, transparent 30%), radial-gradient(circle at top right, #e7eeff, transparent 30%), var(--bg);
+        color: var(--text);
+      }
+      .wrap {
+        max-width: 1120px;
+        margin: 0 auto;
+        padding: 40px 24px 80px;
+      }
+      h1 {
+        margin: 0 0 8px;
+        font-size: 40px;
+      }
+      p {
+        margin: 0 0 28px;
+        color: var(--muted);
+        line-height: 1.6;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+        gap: 16px;
+      }
+      .card {
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 20px;
+        padding: 16px;
+        box-shadow: 0 10px 24px rgba(49, 38, 77, 0.06);
+      }
+      .card img {
+        width: 100%;
+        aspect-ratio: 1;
+        display: block;
+        image-rendering: pixelated;
+        image-rendering: crisp-edges;
+        background: #fff;
+        border-radius: 16px;
+      }
+      .meta {
+        margin-top: 12px;
+        display: grid;
+        gap: 6px;
+      }
+      .title {
+        font-weight: 700;
+        font-size: 15px;
+      }
+      .sub {
+        color: var(--muted);
+        font-size: 13px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <h1>Open Pixel Pets</h1>
+      <p>A first open-source multi-species pixel pet gallery with breeds, states, and colorways. This is the starting point for a GitHub-publishable pet image system.</p>
+      <div class="grid">
+        
+          <div class="card">
+            <img src="./sprites/cat-british-idle.svg" alt="Cat British Shorthair idle" />
+            <div class="meta">
+              <div class="title">Cat · British Shorthair</div>
+              <div class="sub">state: idle</div>
+              <div class="sub">cat-british-idle.svg</div>
+            </div>
+          </div>
+        
+          <div class="card">
+            <img src="./sprites/cat-british-happy.svg" alt="Cat British Shorthair happy" />
+            <div class="meta">
+              <div class="title">Cat · British Shorthair</div>
+              <div class="sub">state: happy</div>
+              <div class="sub">cat-british-happy.svg</div>
+            </div>
+          </div>
+        
+          <div class="card">
+            <img src="./sprites/cat-british-blink.svg" alt="Cat British Shorthair blink" />
+            <div class="meta">
+              <div class="title">Cat · British Shorthair</div>
+              <div class="sub">state: blink</div>
+              <div class="sub">cat-british-blink.svg</div>
+            </div>
+          </div>
+        
+          <div class="card">
+            <img src="./sprites/cat-british-surprised.svg" alt="Cat British Shorthair surprised" />
+            <div class="meta">
+              <div class="title">Cat · British Shorthair</div>
+              <div class="sub">state: surprised</div>
+              <div class="sub">cat-british-surprised.svg</div>
+            </div>
+          </div>
+        
+          <div class="card">
+            <img src="./sprites/cat-orange-tabby-idle.svg" alt="Cat Orange Tabby idle" />
+            <div class="meta">
+              <div class="title">Cat · Orange Tabby</div>
+              <div class="sub">state: idle</div>
+              <div class="sub">cat-orange-tabby-idle.svg</div>
+            </div>
+          </div>
+        
+          <div class="card">
+            <img src="./sprites/cat-orange-tabby-happy.svg" alt="Cat Orange Tabby happy" />
+            <div class="meta">
+              <div class="title">Cat · Orange Tabby</div>
+              <div class="sub">state: happy</div>
+              <div class="sub">cat-orange-tabby-happy.svg</div>
+            </div>
+          </div>
+        
+          <div class="card">
+            <img src="./sprites/cat-orange-tabby-blink.svg" alt="Cat Orange Tabby blink" />
+            <div class="meta">
+              <div class="title">Cat · Orange Tabby</div>
+              <div class="sub">state: blink</div>
+              <div class="sub">cat-orange-tabby-blink.svg</div>
+            </div>
+          </div>
+        
+          <div class="card">
+            <img src="./sprites/cat-orange-tabby-surprised.svg" alt="Cat Orange Tabby surprised" />
+            <div class="meta">
+              <div class="title">Cat · Orange Tabby</div>
+              <div class="sub">state: surprised</div>
+              <div class="sub">cat-orange-tabby-surprised.svg</div>
+            </div>
+          </div>
+        
+          <div class="card">
+            <img src="./sprites/dog-shiba-idle.svg" alt="Dog Shiba idle" />
+            <div class="meta">
+              <div class="title">Dog · Shiba</div>
+              <div class="sub">state: idle</div>
+              <div class="sub">dog-shiba-idle.svg</div>
+            </div>
+          </div>
+        
+          <div class="card">
+            <img src="./sprites/dog-shiba-happy.svg" alt="Dog Shiba happy" />
+            <div class="meta">
+              <div class="title">Dog · Shiba</div>
+              <div class="sub">state: happy</div>
+              <div class="sub">dog-shiba-happy.svg</div>
+            </div>
+          </div>
+        
+          <div class="card">
+            <img src="./sprites/dog-shiba-blink.svg" alt="Dog Shiba blink" />
+            <div class="meta">
+              <div class="title">Dog · Shiba</div>
+              <div class="sub">state: blink</div>
+              <div class="sub">dog-shiba-blink.svg</div>
+            </div>
+          </div>
+        
+          <div class="card">
+            <img src="./sprites/dog-shiba-surprised.svg" alt="Dog Shiba surprised" />
+            <div class="meta">
+              <div class="title">Dog · Shiba</div>
+              <div class="sub">state: surprised</div>
+              <div class="sub">dog-shiba-surprised.svg</div>
+            </div>
+          </div>
+        
+          <div class="card">
+            <img src="./sprites/dog-corgi-idle.svg" alt="Dog Corgi idle" />
+            <div class="meta">
+              <div class="title">Dog · Corgi</div>
+              <div class="sub">state: idle</div>
+              <div class="sub">dog-corgi-idle.svg</div>
+            </div>
+          </div>
+        
+          <div class="card">
+            <img src="./sprites/dog-corgi-happy.svg" alt="Dog Corgi happy" />
+            <div class="meta">
+              <div class="title">Dog · Corgi</div>
+              <div class="sub">state: happy</div>
+              <div class="sub">dog-corgi-happy.svg</div>
+            </div>
+          </div>
+        
+          <div class="card">
+            <img src="./sprites/dog-corgi-blink.svg" alt="Dog Corgi blink" />
+            <div class="meta">
+              <div class="title">Dog · Corgi</div>
+              <div class="sub">state: blink</div>
+              <div class="sub">dog-corgi-blink.svg</div>
+            </div>
+          </div>
+        
+          <div class="card">
+            <img src="./sprites/dog-corgi-surprised.svg" alt="Dog Corgi surprised" />
+            <div class="meta">
+              <div class="title">Dog · Corgi</div>
+              <div class="sub">state: surprised</div>
+              <div class="sub">dog-corgi-surprised.svg</div>
+            </div>
+          </div>
+        
+          <div class="card">
+            <img src="./sprites/rabbit-lop-idle.svg" alt="Rabbit Lop Rabbit idle" />
+            <div class="meta">
+              <div class="title">Rabbit · Lop Rabbit</div>
+              <div class="sub">state: idle</div>
+              <div class="sub">rabbit-lop-idle.svg</div>
+            </div>
+          </div>
+        
+          <div class="card">
+            <img src="./sprites/rabbit-lop-happy.svg" alt="Rabbit Lop Rabbit happy" />
+            <div class="meta">
+              <div class="title">Rabbit · Lop Rabbit</div>
+              <div class="sub">state: happy</div>
+              <div class="sub">rabbit-lop-happy.svg</div>
+            </div>
+          </div>
+        
+          <div class="card">
+            <img src="./sprites/rabbit-lop-blink.svg" alt="Rabbit Lop Rabbit blink" />
+            <div class="meta">
+              <div class="title">Rabbit · Lop Rabbit</div>
+              <div class="sub">state: blink</div>
+              <div class="sub">rabbit-lop-blink.svg</div>
+            </div>
+          </div>
+        
+          <div class="card">
+            <img src="./sprites/rabbit-lop-surprised.svg" alt="Rabbit Lop Rabbit surprised" />
+            <div class="meta">
+              <div class="title">Rabbit · Lop Rabbit</div>
+              <div class="sub">state: surprised</div>
+              <div class="sub">rabbit-lop-surprised.svg</div>
+            </div>
+          </div>
+        
+          <div class="card">
+            <img src="./sprites/rabbit-dwarf-idle.svg" alt="Rabbit Dwarf Rabbit idle" />
+            <div class="meta">
+              <div class="title">Rabbit · Dwarf Rabbit</div>
+              <div class="sub">state: idle</div>
+              <div class="sub">rabbit-dwarf-idle.svg</div>
+            </div>
+          </div>
+        
+          <div class="card">
+            <img src="./sprites/rabbit-dwarf-happy.svg" alt="Rabbit Dwarf Rabbit happy" />
+            <div class="meta">
+              <div class="title">Rabbit · Dwarf Rabbit</div>
+              <div class="sub">state: happy</div>
+              <div class="sub">rabbit-dwarf-happy.svg</div>
+            </div>
+          </div>
+        
+          <div class="card">
+            <img src="./sprites/rabbit-dwarf-blink.svg" alt="Rabbit Dwarf Rabbit blink" />
+            <div class="meta">
+              <div class="title">Rabbit · Dwarf Rabbit</div>
+              <div class="sub">state: blink</div>
+              <div class="sub">rabbit-dwarf-blink.svg</div>
+            </div>
+          </div>
+        
+          <div class="card">
+            <img src="./sprites/rabbit-dwarf-surprised.svg" alt="Rabbit Dwarf Rabbit surprised" />
+            <div class="meta">
+              <div class="title">Rabbit · Dwarf Rabbit</div>
+              <div class="sub">state: surprised</div>
+              <div class="sub">rabbit-dwarf-surprised.svg</div>
+            </div>
+          </div>
+        
+          <div class="card">
+            <img src="./sprites/bird-parrot-idle.svg" alt="Bird Parrot idle" />
+            <div class="meta">
+              <div class="title">Bird · Parrot</div>
+              <div class="sub">state: idle</div>
+              <div class="sub">bird-parrot-idle.svg</div>
+            </div>
+          </div>
+        
+          <div class="card">
+            <img src="./sprites/bird-parrot-happy.svg" alt="Bird Parrot happy" />
+            <div class="meta">
+              <div class="title">Bird · Parrot</div>
+              <div class="sub">state: happy</div>
+              <div class="sub">bird-parrot-happy.svg</div>
+            </div>
+          </div>
+        
+          <div class="card">
+            <img src="./sprites/bird-parrot-blink.svg" alt="Bird Parrot blink" />
+            <div class="meta">
+              <div class="title">Bird · Parrot</div>
+              <div class="sub">state: blink</div>
+              <div class="sub">bird-parrot-blink.svg</div>
+            </div>
+          </div>
+        
+          <div class="card">
+            <img src="./sprites/bird-parrot-surprised.svg" alt="Bird Parrot surprised" />
+            <div class="meta">
+              <div class="title">Bird · Parrot</div>
+              <div class="sub">state: surprised</div>
+              <div class="sub">bird-parrot-surprised.svg</div>
+            </div>
+          </div>
+        
+          <div class="card">
+            <img src="./sprites/bird-duck-idle.svg" alt="Bird Duck idle" />
+            <div class="meta">
+              <div class="title">Bird · Duck</div>
+              <div class="sub">state: idle</div>
+              <div class="sub">bird-duck-idle.svg</div>
+            </div>
+          </div>
+        
+          <div class="card">
+            <img src="./sprites/bird-duck-happy.svg" alt="Bird Duck happy" />
+            <div class="meta">
+              <div class="title">Bird · Duck</div>
+              <div class="sub">state: happy</div>
+              <div class="sub">bird-duck-happy.svg</div>
+            </div>
+          </div>
+        
+          <div class="card">
+            <img src="./sprites/bird-duck-blink.svg" alt="Bird Duck blink" />
+            <div class="meta">
+              <div class="title">Bird · Duck</div>
+              <div class="sub">state: blink</div>
+              <div class="sub">bird-duck-blink.svg</div>
+            </div>
+          </div>
+        
+          <div class="card">
+            <img src="./sprites/bird-duck-surprised.svg" alt="Bird Duck surprised" />
+            <div class="meta">
+              <div class="title">Bird · Duck</div>
+              <div class="sub">state: surprised</div>
+              <div class="sub">bird-duck-surprised.svg</div>
+            </div>
+          </div>
+        
+          <div class="card">
+            <img src="./sprites/hamster-golden-idle.svg" alt="Hamster Golden Hamster idle" />
+            <div class="meta">
+              <div class="title">Hamster · Golden Hamster</div>
+              <div class="sub">state: idle</div>
+              <div class="sub">hamster-golden-idle.svg</div>
+            </div>
+          </div>
+        
+          <div class="card">
+            <img src="./sprites/hamster-golden-happy.svg" alt="Hamster Golden Hamster happy" />
+            <div class="meta">
+              <div class="title">Hamster · Golden Hamster</div>
+              <div class="sub">state: happy</div>
+              <div class="sub">hamster-golden-happy.svg</div>
+            </div>
+          </div>
+        
+          <div class="card">
+            <img src="./sprites/hamster-golden-blink.svg" alt="Hamster Golden Hamster blink" />
+            <div class="meta">
+              <div class="title">Hamster · Golden Hamster</div>
+              <div class="sub">state: blink</div>
+              <div class="sub">hamster-golden-blink.svg</div>
+            </div>
+          </div>
+        
+          <div class="card">
+            <img src="./sprites/hamster-golden-surprised.svg" alt="Hamster Golden Hamster surprised" />
+            <div class="meta">
+              <div class="title">Hamster · Golden Hamster</div>
+              <div class="sub">state: surprised</div>
+              <div class="sub">hamster-golden-surprised.svg</div>
+            </div>
+          </div>
+        
+          <div class="card">
+            <img src="./sprites/hamster-pudding-idle.svg" alt="Hamster Pudding Hamster idle" />
+            <div class="meta">
+              <div class="title">Hamster · Pudding Hamster</div>
+              <div class="sub">state: idle</div>
+              <div class="sub">hamster-pudding-idle.svg</div>
+            </div>
+          </div>
+        
+          <div class="card">
+            <img src="./sprites/hamster-pudding-happy.svg" alt="Hamster Pudding Hamster happy" />
+            <div class="meta">
+              <div class="title">Hamster · Pudding Hamster</div>
+              <div class="sub">state: happy</div>
+              <div class="sub">hamster-pudding-happy.svg</div>
+            </div>
+          </div>
+        
+          <div class="card">
+            <img src="./sprites/hamster-pudding-blink.svg" alt="Hamster Pudding Hamster blink" />
+            <div class="meta">
+              <div class="title">Hamster · Pudding Hamster</div>
+              <div class="sub">state: blink</div>
+              <div class="sub">hamster-pudding-blink.svg</div>
+            </div>
+          </div>
+        
+          <div class="card">
+            <img src="./sprites/hamster-pudding-surprised.svg" alt="Hamster Pudding Hamster surprised" />
+            <div class="meta">
+              <div class="title">Hamster · Pudding Hamster</div>
+              <div class="sub">state: surprised</div>
+              <div class="sub">hamster-pudding-surprised.svg</div>
+            </div>
+          </div>
+        
+          <div class="card">
+            <img src="./sprites/fish-goldfish-idle.svg" alt="Fish Goldfish idle" />
+            <div class="meta">
+              <div class="title">Fish · Goldfish</div>
+              <div class="sub">state: idle</div>
+              <div class="sub">fish-goldfish-idle.svg</div>
+            </div>
+          </div>
+        
+          <div class="card">
+            <img src="./sprites/fish-goldfish-happy.svg" alt="Fish Goldfish happy" />
+            <div class="meta">
+              <div class="title">Fish · Goldfish</div>
+              <div class="sub">state: happy</div>
+              <div class="sub">fish-goldfish-happy.svg</div>
+            </div>
+          </div>
+        
+          <div class="card">
+            <img src="./sprites/fish-goldfish-blink.svg" alt="Fish Goldfish blink" />
+            <div class="meta">
+              <div class="title">Fish · Goldfish</div>
+              <div class="sub">state: blink</div>
+              <div class="sub">fish-goldfish-blink.svg</div>
+            </div>
+          </div>
+        
+          <div class="card">
+            <img src="./sprites/fish-goldfish-surprised.svg" alt="Fish Goldfish surprised" />
+            <div class="meta">
+              <div class="title">Fish · Goldfish</div>
+              <div class="sub">state: surprised</div>
+              <div class="sub">fish-goldfish-surprised.svg</div>
+            </div>
+          </div>
+        
+          <div class="card">
+            <img src="./sprites/fish-clownfish-idle.svg" alt="Fish Clownfish idle" />
+            <div class="meta">
+              <div class="title">Fish · Clownfish</div>
+              <div class="sub">state: idle</div>
+              <div class="sub">fish-clownfish-idle.svg</div>
+            </div>
+          </div>
+        
+          <div class="card">
+            <img src="./sprites/fish-clownfish-happy.svg" alt="Fish Clownfish happy" />
+            <div class="meta">
+              <div class="title">Fish · Clownfish</div>
+              <div class="sub">state: happy</div>
+              <div class="sub">fish-clownfish-happy.svg</div>
+            </div>
+          </div>
+        
+          <div class="card">
+            <img src="./sprites/fish-clownfish-blink.svg" alt="Fish Clownfish blink" />
+            <div class="meta">
+              <div class="title">Fish · Clownfish</div>
+              <div class="sub">state: blink</div>
+              <div class="sub">fish-clownfish-blink.svg</div>
+            </div>
+          </div>
+        
+          <div class="card">
+            <img src="./sprites/fish-clownfish-surprised.svg" alt="Fish Clownfish surprised" />
+            <div class="meta">
+              <div class="title">Fish · Clownfish</div>
+              <div class="sub">state: surprised</div>
+              <div class="sub">fish-clownfish-surprised.svg</div>
+            </div>
+          </div>
+        
+          <div class="card">
+            <img src="./sprites/turtle-slider-idle.svg" alt="Turtle Slider Turtle idle" />
+            <div class="meta">
+              <div class="title">Turtle · Slider Turtle</div>
+              <div class="sub">state: idle</div>
+              <div class="sub">turtle-slider-idle.svg</div>
+            </div>
+          </div>
+        
+          <div class="card">
+            <img src="./sprites/turtle-slider-happy.svg" alt="Turtle Slider Turtle happy" />
+            <div class="meta">
+              <div class="title">Turtle · Slider Turtle</div>
+              <div class="sub">state: happy</div>
+              <div class="sub">turtle-slider-happy.svg</div>
+            </div>
+          </div>
+        
+          <div class="card">
+            <img src="./sprites/turtle-slider-blink.svg" alt="Turtle Slider Turtle blink" />
+            <div class="meta">
+              <div class="title">Turtle · Slider Turtle</div>
+              <div class="sub">state: blink</div>
+              <div class="sub">turtle-slider-blink.svg</div>
+            </div>
+          </div>
+        
+          <div class="card">
+            <img src="./sprites/turtle-slider-surprised.svg" alt="Turtle Slider Turtle surprised" />
+            <div class="meta">
+              <div class="title">Turtle · Slider Turtle</div>
+              <div class="sub">state: surprised</div>
+              <div class="sub">turtle-slider-surprised.svg</div>
+            </div>
+          </div>
+        
+          <div class="card">
+            <img src="./sprites/turtle-star-idle.svg" alt="Turtle Star Tortoise idle" />
+            <div class="meta">
+              <div class="title">Turtle · Star Tortoise</div>
+              <div class="sub">state: idle</div>
+              <div class="sub">turtle-star-idle.svg</div>
+            </div>
+          </div>
+        
+          <div class="card">
+            <img src="./sprites/turtle-star-happy.svg" alt="Turtle Star Tortoise happy" />
+            <div class="meta">
+              <div class="title">Turtle · Star Tortoise</div>
+              <div class="sub">state: happy</div>
+              <div class="sub">turtle-star-happy.svg</div>
+            </div>
+          </div>
+        
+          <div class="card">
+            <img src="./sprites/turtle-star-blink.svg" alt="Turtle Star Tortoise blink" />
+            <div class="meta">
+              <div class="title">Turtle · Star Tortoise</div>
+              <div class="sub">state: blink</div>
+              <div class="sub">turtle-star-blink.svg</div>
+            </div>
+          </div>
+        
+          <div class="card">
+            <img src="./sprites/turtle-star-surprised.svg" alt="Turtle Star Tortoise surprised" />
+            <div class="meta">
+              <div class="title">Turtle · Star Tortoise</div>
+              <div class="sub">state: surprised</div>
+              <div class="sub">turtle-star-surprised.svg</div>
+            </div>
+          </div>
+        
+      </div>
+    </div>
+  </body>
+</html>

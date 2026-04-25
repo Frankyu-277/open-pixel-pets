@@ -1,0 +1,151 @@
+{
+  "style": {
+    "grid": 24,
+    "cell": 8,
+    "background": "#ffffff",
+    "outline": "#2c2520"
+  },
+  "states": ["idle", "happy", "blink", "surprised"],
+  "species": [
+    {
+      "id": "cat",
+      "name": "Cat",
+      "breeds": [
+        {
+          "id": "british",
+          "name": "British Shorthair",
+          "primary": "#aebad2",
+          "secondary": "#eef2f8",
+          "accent": "#d29b59"
+        },
+        {
+          "id": "orange-tabby",
+          "name": "Orange Tabby",
+          "primary": "#f09a49",
+          "secondary": "#fff3df",
+          "accent": "#c86c2f"
+        }
+      ]
+    },
+    {
+      "id": "dog",
+      "name": "Dog",
+      "breeds": [
+        {
+          "id": "shiba",
+          "name": "Shiba",
+          "primary": "#ef9d50",
+          "secondary": "#fff0da",
+          "accent": "#c96c34"
+        },
+        {
+          "id": "corgi",
+          "name": "Corgi",
+          "primary": "#d99048",
+          "secondary": "#fff3df",
+          "accent": "#b5642e"
+        }
+      ]
+    },
+    {
+      "id": "rabbit",
+      "name": "Rabbit",
+      "breeds": [
+        {
+          "id": "lop",
+          "name": "Lop Rabbit",
+          "primary": "#fbf7f2",
+          "secondary": "#f0dac4",
+          "accent": "#d8a78d"
+        },
+        {
+          "id": "dwarf",
+          "name": "Dwarf Rabbit",
+          "primary": "#fff7ee",
+          "secondary": "#efc7b7",
+          "accent": "#d79f94"
+        }
+      ]
+    },
+    {
+      "id": "bird",
+      "name": "Bird",
+      "breeds": [
+        {
+          "id": "parrot",
+          "name": "Parrot",
+          "primary": "#ec5446",
+          "secondary": "#facd3a",
+          "accent": "#5db35d"
+        },
+        {
+          "id": "duck",
+          "name": "Duck",
+          "primary": "#fff9ec",
+          "secondary": "#ffcb4a",
+          "accent": "#ff9e4c"
+        }
+      ]
+    },
+    {
+      "id": "hamster",
+      "name": "Hamster",
+      "breeds": [
+        {
+          "id": "golden",
+          "name": "Golden Hamster",
+          "primary": "#c29059",
+          "secondary": "#f6dfbd",
+          "accent": "#8f5f33"
+        },
+        {
+          "id": "pudding",
+          "name": "Pudding Hamster",
+          "primary": "#efcf85",
+          "secondary": "#fff0cb",
+          "accent": "#ba9152"
+        }
+      ]
+    },
+    {
+      "id": "fish",
+      "name": "Fish",
+      "breeds": [
+        {
+          "id": "goldfish",
+          "name": "Goldfish",
+          "primary": "#f29a49",
+          "secondary": "#fff0cf",
+          "accent": "#d66b2b"
+        },
+        {
+          "id": "clownfish",
+          "name": "Clownfish",
+          "primary": "#f07b2f",
+          "secondary": "#fff8f0",
+          "accent": "#2f2d35"
+        }
+      ]
+    },
+    {
+      "id": "turtle",
+      "name": "Turtle",
+      "breeds": [
+        {
+          "id": "slider",
+          "name": "Slider Turtle",
+          "primary": "#86a36b",
+          "secondary": "#d8bf7f",
+          "accent": "#5e7448"
+        },
+        {
+          "id": "star",
+          "name": "Star Tortoise",
+          "primary": "#9a7a55",
+          "secondary": "#e4c881",
+          "accent": "#6e4d33"
+        }
+      ]
+    }
+  ]
+}
